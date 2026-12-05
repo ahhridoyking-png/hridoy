@@ -1,0 +1,1 @@
+# SMS HUB runs on Python 3.10+ standard library only; no extra pip packages required.
